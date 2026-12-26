@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LovbyTwo | Love in Every Detail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@200;300;400&family=Courier+Prime&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Brand splash (uses logo.jpg as background) -->
+<div class="splash" id="splash" aria-hidden="true"><span class="splash-line"></span></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header>
+  
+  <a href="#home" class="logo">
+    LovbyTwo 
+    <small>Wear your glow</small>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav id="navbar">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#history">Our History</a>
+    <a href="#works">Our Works</a>
+    <a href="#catalogue">Shop</a>
+    <a href="#offer">What We Offer</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <!-- <p class="subtitle">WELCOME TO LOVBYTWO</p> -->
+    <h1>Love in Every<br><em>Detail.</em></h1>
+    <p>Beautiful creations, thoughtful gifts and little
+       surprises made with love.</p>
+    <a href="#catalogue" class="btn">Explore Our Collection ↗</a>
+  </div>
+  <div class="hero-bottom">JEWELLERY · BOUQUETS · HAMPERS</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="about-image">
+    <img src="about.jpeg" alt="Beautiful gift packaging">
+  </div>
+
+  <div class="about-content">
+    <p class="subtitle">GET TO KNOW US</p>
+    <h2>About <em>LovbyTwo</em></h2>
+    <p>
+      LovbyTwo is a creative gifting brand built with passion,
+      imagination and love.
+    </p>
+    <p>
+      What started with a jewellery idea gradually grew into
+      handmade bouquets and beautiful gift hampers.
+      We believe every gift has a story and every little
+      detail can make someone feel special.
+    </p>
+    <h3 class="signature">Love, creativity & happiness </h3>
+  </div>
+</section>
+
+<!-- HISTORY -->
+<section class="history section" id="history">
+  <div class="heading light">
+    <p class="subtitle">OUR JOURNEY</p>
+    <h2>The Story of <em>LovbyTwo</em></h2>
+    <p>Our dream was to create a one-stop platform offering jewellery, handmade bouquets, and customised hampers, making meaningful gifting.
+
+    </p>
+  </div>
+
+  <div class="history-grid">
+    <article>
+      <span>01</span>
+      <h3>The Beginning</h3>
+      <p>LovbyTwo began with a simple jewellery idea
+         and a passion for creativity.</p>
+    </article>
+    <article>
+      <span>02</span>
+      <h3>Our Journey</h3>
+      <p>The idea behind LOVBYTWO was to combine different creative products under one brand rather than limiting ourselves to only one category.</p>
+    </article>
+    <article>
+      <span>03</span>
+      <h3>Growing Together</h3>
+      <p>We started creating personalised hampers
+         for different occasions.</p>
+    </article>
+    <article>
+      <span>04</span>
+      <h3>Our Dream</h3>
+      <p>Our dream is to grow our brand and spread
+         happiness through every creation.</p>
+    </article>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section class="works section" id="works">
+  <div class="heading">
+    <p class="subtitle">OUR CREATIONS</p>
+    <h2>Our <em>Works</em></h2>
+    <p>A collection of things made to bring smiles.</p>
+  </div>
+
+  <div class="work-grid">
+    <article class="work-card" data-filter="jewellery" role="link" tabindex="0" title="Shop Jewellery">
+      <img src="jew.jpeg" alt="Jewellery collection">
+      <div class="work-info">
+        <h3>Jewellery</h3>
+        <p>Elegant pieces for your special moments.</p>
+      </div>
+    </article>
+
+    <article class="work-card" data-filter="bouquets" role="link" tabindex="0" title="Shop Handmade Bouquets">
+      <img src="boq.jpeg" alt="Flower bouquet">
+      <div class="work-info">
+        <h3>Handmade Bouquets</h3>
+        <p>Beautiful bouquets created with love.</p>
+      </div>
+    </article>
+
+    <article class="work-card" data-filter="hampers" role="link" tabindex="0" title="Shop Customised Hampers">
+      <img src="ham.jpeg" alt="Gift hamper">
+      <div class="work-info">
+        <h3>Gift Hampers</h3>
+        <p>Thoughtful gifts for every celebration.</p>
+      </div>
+    </article>
+  </div>
+
+  <p class="photo-note">
+    Our work, our creatives, our lovbytwo stories 
+  </p>
+</section>
+
+<!-- CATALOGUE -->
+<section class="catalogue section" id="catalogue">
+  <div class="heading">
+    <p class="subtitle">SHOP ON WHATSAPP</p>
+    <h2>Our <em>Catalogue</em></h2>
+    <p>Choose your favourite and order instantly on WhatsApp.</p>
+  </div>
+
+  <div class="filter-bar" id="filterBar" role="group" aria-label="Filter products by category"></div>
+  <div class="filter-bar sub-filter-bar" id="subFilterBar" role="group" aria-label="Filter by type" hidden></div>
+  <p class="product-count" id="productCount" aria-live="polite"></p>
+  <div class="product-grid" id="productGrid"></div>
+
+  <noscript>
+    <p class="catalogue-note">Please enable JavaScript to view the catalogue, or
+      <a href="https://wa.me/918156816805">message us on WhatsApp</a>.</p>
+  </noscript>
+
+  <p class="catalogue-note">
+    Looking for something custom?
+    <a href="https://wa.me/918156816805?text=Hello%20LovbyTwo!%20I%20would%20like%20to%20enquire%20about%20a%20customised%20gift.">Tell us on WhatsApp</a>
+  </p>
+</section>
+
+<!-- WHAT WE OFFER -->
+<section class="offer section" id="offer">
+  <div class="heading">
+    <p class="subtitle">MADE FOR YOUR SPECIAL PEOPLE</p>
+    <h2>What We <em>Offer</em></h2>
+  </div>
+
+  <div class="offer-grid">
+    <div class="offer-card">
+      <span>💎</span>
+      <h3>Jewellery</h3>
+      <p>Beautiful jewellery collections for everyday
+         elegance and special occasions.</p>
+    </div>
+
+    <div class="offer-card">
+      <span>✿</span>
+      <h3>Bouquets</h3>
+      <p>Creative handmade bouquets to express
+         your love and happiness.</p>
+    </div>
+
+    <div class="offer-card">
+      <span>🎁</span>
+      <h3>Gift Hampers</h3>
+      <p>Specially arranged hampers for birthdays,
+         celebrations and surprises.</p>
+    </div>
+
+    <div class="offer-card">
+      <span>✧</span>
+      <h3>Personalised Gifts</h3>
+      <p>Thoughtful gifting ideas made special
+         for your loved ones.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+  <div>
+    <p class="subtitle">LET'S CONNECT</p>
+    <h2>Let's make<br><em>memories together.</em></h2>
+    <p>We would love to hear from you.
+       Contact us for orders and enquiries.</p>
+  </div>
+
+  <div class="contact-details">
+    <div>
+      <span>EMAIL</span>
+      <a href="mailto:lovbytwo@gmail.com">lovbytwo@gmail.com</a>
+    </div>
+    <div>
+      <span>PHONE / WHATSAPP</span>
+      <a href="tel:+918156816805">+91 8156816805</a>
+    </div>
+    <div>
+      <span>LOCATION</span>
+      <p>Kochi, Kerala, India</p>
+    </div>
+    <div>
+      <span>INSTAGRAM</span>
+      <a href="https://instagram.com/lovbytwo">@lovbytwo</a>
+    </div>
+    <a href="https://wa.me/918156816805" class="btn contact-btn">
+      Contact Us ↗
+    </a>
+  </div>
+</section>
+
+<footer>
+  <h2>LovbyTwo <span></span></h2>
+  <p>Jewellery · Bouquets · Hampers</p>
+  <p class="footer-line">Spread love, one gift at a time.</p>
+  <small>© <span id="year"></span> LovbyTwo. All rights reserved.</small>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
